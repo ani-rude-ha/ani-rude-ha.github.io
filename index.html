@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Be My Valentine?</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <main class="card" id="question-screen">
+    <h1>Will you be my Valentine? 💖</h1>
+
+    <p class="subtitle">
+      Choose wisely… there is only one right answer. 😉
+    </p>
+
+    <div class="choices">
+      <button id="yesBtn" class="btn yes">Yes</button>
+      <button id="noBtn" class="btn no">No</button>
+    </div>
+  </main>
+
+  <!-- Shown after clicking "Yes" -->
+  <section class="card hidden" id="yes-screen">
+    <h1>I am honoured 🥹</h1>
+    <p class="subtitle">
+      Thank you for saying yes. You just made my day.
+    </p>
+    <img
+      src="jin-fish.png"
+      alt="Person happily hugging a big fish at the beach"
+      class="jin-fish-image"
+    />
+  </section>
+
+  <!-- Shown after clicking "No" -->
+  <section class="card hidden" id="no-screen">
+    <h1>Oh no… 💔</h1>
+    <p class="subtitle">
+      You really meant no?  
+      Look at this poor puppy and reconsider…
+    </p>
+    <img
+      src="sad-puppy.png"
+      alt="Very sad puppy with big watery eyes"
+      class="sad-image"
+    />
+    <button class="link-btn" id="confirmNoBtn">
+      If you really want to continue, click here :(
+    </button>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
